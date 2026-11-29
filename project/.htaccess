@@ -1,0 +1,7 @@
+# Opsional: URL ringkas. Butuh mod_rewrite dan AllowOverride All.
+# Aktifkan dengan menghapus tanda # pada baris di bawah.
+#RewriteEngine On
+#RewriteBase /Lab9Web/project/
+#RewriteCond %{REQUEST_FILENAME} !-f
+#RewriteCond %{REQUEST_FILENAME} !-d
+#RewriteRule ^(.+)$ index.php?page=$1 [QSA,L]
